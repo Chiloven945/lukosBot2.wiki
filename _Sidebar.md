@@ -1,0 +1,2 @@
+[![Telegram](https://img.shields.io/badge/Telegram-LukosBot2-2299d5?style=flat-square&logo=telegram&logoColor=2ba3df)](https://t.me/lukos945_bot)
+[![Discord](https://img.shields.io/badge/Discord-LukosBot2-5662f6?style=flat-square&logo=discord&logoColor=ffffff)](https://discord.com/oauth2/authorize?client_id=1417426824618573906)

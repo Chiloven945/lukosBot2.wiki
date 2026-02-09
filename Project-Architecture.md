@@ -1,5 +1,3 @@
-# Project Architecture
-
 > [!WARNING]
 > Since the project is still in its early stages, the architecture may change and be refactored at any time, and the
 > content here may not reflect the current specific architecture in a timely manner.

@@ -1,5 +1,3 @@
-# lukosBot2 Wiki
-
 <img width=192px src="https://github.com/user-attachments/assets/37b34efd-b4b4-4d23-89e9-06acc297c3d1">
 
 Welcome to the lukosBot2 project Wiki!
